@@ -16,7 +16,7 @@ Tujuan dashboard ini adalah memberikan gambaran mengenai performa penjualan, keu
 
 **Dataset:** Sample Superstore Sales Dataset
 
-**Format:** CSV (Comma-Separated Values)
+**Format:** CSV 
 
 Dataset yang digunakan adalah Sample Superstore Sales Dataset yang berisi data transaksi penjualan retail. Dataset ini mencakup informasi mengenai pesanan, tanggal transaksi, kategori produk, segmen pelanggan, jumlah produk terjual, nilai penjualan, dan keuntungan.
 
